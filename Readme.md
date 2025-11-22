@@ -26,7 +26,7 @@ Node JS, Express, MySQL, MongoDB
 Created for backend and database integration learning.
 ```
 ````
-## 目录结构
+## Directory Structure
 
 ```text
 package.json
@@ -46,15 +46,15 @@ src/
     notes.js
 ```
 
-## 脚本说明
+## Scripts
 
-- `npm start` 启动应用（读取 `.env` 的 `PORT`）
-- `npm run seed` 初始化并填充示例数据（MySQL 与 MongoDB）
-- `npm run seed:mysql` 仅执行 MySQL 初始化与示例数据
-- `npm run seed:mongo` 仅填充 MongoDB 示例数据
-- `npm run test:users` 运行 `/users` 接口 CRUD 测试
-- `npm run test:notes` 运行 `/notes` 接口 CRUD 测试
-- `npm run test:api` 顺序执行用户与笔记接口测试
-- `npm run clean` 清理 MySQL `users` 表与 MongoDB `notes` 集合
-- `npm run clean:mysql` 仅清理 MySQL `users` 表
-- `npm run clean:mongo` 仅清理 MongoDB `notes` 集合
+- `npm start` Start the app (reads `PORT` from `.env`)
+- `npm run seed` Initialize and seed sample data (MySQL and MongoDB)
+- `npm run seed:mysql` Initialize and seed MySQL only
+- `npm run seed:mongo` Seed MongoDB only
+- `npm run test:users` Run CRUD tests for `/users`
+- `npm run test:notes` Run CRUD tests for `/notes`
+- `npm run test:api` Run user and note API tests sequentially
+- `npm run clean` Clear MySQL `users` table and MongoDB `notes` collection
+- `npm run clean:mysql` Clear MySQL `users` table only
+- `npm run clean:mongo` Clear MongoDB `notes` collection only
