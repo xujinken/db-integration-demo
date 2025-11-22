@@ -1,0 +1,24 @@
+{
+  "name": "db-integration-demo",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "seed": "node example/seed.js",
+    "seed:mysql": "node example/seed.js mysql",
+    "seed:mongo": "node example/seed.js mongo",
+    "test:api": "npm run test:users && npm run test:notes",
+    "test:users": "node example/test-users.js",
+    "test:notes": "node example/test-notes.js",
+    "clean": "node example/cleanup.js",
+    "clean:mysql": "node example/cleanup.js mysql",
+    "clean:mongo": "node example/cleanup.js mongo"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongodb": "^6.10.0",
+    "mysql2": "^3.9.8"
+  }
+}
